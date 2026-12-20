@@ -3,7 +3,7 @@
 **`Desenvolvedor`**
 
 
-Me chamo **Júlio César Neri**, tenho 21 anos e sou natural do Rio de Janeiro. Sou **formado em Análise e Desenvolvimento de Sistemas pela Universidade Estácio de Sá** e atualmente tenho **concluído** uma **pós-graduação** em **Desenvolvimento Full Stack na Universidade Anhanguera.**
+Me chamo **Júlio César Neri**, tenho 22 anos e sou natural do Rio de Janeiro. Sou **formado em Análise e Desenvolvimento de Sistemas pela Universidade Estácio de Sá** e atualmente tenho **concluído** uma **pós-graduação** em **Desenvolvimento Full Stack na Universidade Anhanguera.**
 ---
 
 ### 🤖 Linguagens e Tecnologias
